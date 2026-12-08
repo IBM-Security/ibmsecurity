@@ -107,7 +107,7 @@ def compare(isamAppliance1, isamAppliance2, reverseproxy_id, reverseproxy_id2=No
     entries = {}
     for stanza in ret_obj2['data']:
         entries[stanza] = {}
-        stanza_entries = ibmsecurity.isam.web.reverse_proxy.configuration.entry.get_all(isamAppliance2, reverseproxy_id,
+        stanza_entries = ibmsecurity.isam.web.reverse_proxy.configuration.entry.get_all(isamAppliance2, reverseproxy_id2,
                                                                                         stanza)
         for k, v in stanza_entries['data'].items():
             if k not in ignore_entries:
